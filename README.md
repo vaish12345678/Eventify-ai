@@ -1,10 +1,23 @@
-# 🚀 Eventify-AI
+# Eventify-AI
 
-An advanced **Event Management Platform** built with Next.js, MongoDB, and Redis, featuring authentication, event registration, and high-performance caching.
+A scalable full-stack event platform built with Next.js, MongoDB, and Redis, designed for real-world performance and optimized API handling.
 
+##  Highlights
+-  Reduced API response time from **1300ms → 10ms** using Redis caching  
+- Utilized Next.js hybrid rendering (SSR + CSR) for optimized performance and user experience
+-  Implemented **secure JWT Authentication + Role-Based Access Control**  
+-  AI-powered event descriptions using **Gemini API**  
+-  Designed **efficient cache invalidation strategy**
 ---
 
-## ✨ Features
+##  Screenshots
+
+| Landing Page | Events Listing | AI Event Creation |
+|--------------|----------------|--------------------|
+| ![Landing](public/screenshots/home.png) | ![Events](public/screenshots/listing.png) | ![Create](public/screenshots/description.png) |
+
+
+##  Features
 
 *  JWT Authentication (Login/Register)
 *  Role-Based Access Control (User / Organizer / Admin)
@@ -18,7 +31,7 @@ An advanced **Event Management Platform** built with Next.js, MongoDB, and Redis
 
 ---
 
-## 🏗️ Tech Stack
+##  Tech Stack
 
 * **Frontend & Backend:** Next.js (App Router)
 * **Database:** MongoDB (Mongoose)
@@ -28,7 +41,7 @@ An advanced **Event Management Platform** built with Next.js, MongoDB, and Redis
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```src/
 │
@@ -79,22 +92,22 @@ An advanced **Event Management Platform** built with Next.js, MongoDB, and Redis
 
 ---
 
-## ⚙️ Installation
+##  Installation
 
-### 1️⃣ Clone the repository
+###  Clone the repository
 
 ```bash
 git clone https://github.com/your-username/eventify-ai.git
 cd eventify-ai
 ```
 
-### 2️⃣ Install dependencies
+### Install dependencies
 
 ```bash
 npm install
 ```
 
-### 3️⃣ Setup environment variables
+###  Setup environment variables
 
 Create a `.env` file:
 
@@ -106,7 +119,7 @@ GEMINI_API_KEY=asdfghjkmnbvcx
 
 ---
 
-## 🚀 Run the project
+## Run the project
 
 ```bash
 npm run dev
@@ -120,7 +133,7 @@ http://localhost:3000
 
 ---
 
-## ⚡ Caching Strategy (Redis)
+## Caching Strategy (Redis)
 
 * GET requests → Cached in Redis
 * POST/PUT/DELETE → Cache invalidation
@@ -129,7 +142,7 @@ http://localhost:3000
 
 ---
 
-## 🔐 Authentication Flow
+## Authentication Flow
 
 * User registers / logs in
 * JWT token stored in cookies
@@ -138,7 +151,7 @@ http://localhost:3000
 
 ---
 
-## 📌 API Highlights
+##  API Highlights
 
 ### Get All Events
 
@@ -160,14 +173,14 @@ GET /api/events/:id/attendees
 
 ---
 
-## ❌ Error Handling
+##  Error Handling
 
 * Custom 404 page using `not-found.jsx`
 * API-level error responses with proper status codes
 
 ---
 
-## 💡 Future Improvements
+##  Future Improvements
 
 * Middleware-based authentication
 * Pagination & filtering
@@ -176,7 +189,7 @@ GET /api/events/:id/attendees
 
 ---
 
-## 👩‍💻 Author
+##  Author
 
 **Vaishnavi**
 Full Stack Developer 🚀
